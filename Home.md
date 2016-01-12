@@ -16,17 +16,14 @@ OK
 * View (MVVC) layer -> Model layer
 
 NOT OK
-* Model layer -> View (MVVC) layer
-* API layer -> View (MVVC) layer
-* API layer -> Model layer
 * View (MVVC) layer -> API layer
+* Model layer -> View (MVVC) layer
+* API layer -> View (MVVC) layer / Model layer
 
 #### Event bus
 
 Event bus cross all the layers. Each layer can access the event bus. Event bus provides a loose-coupling approach to allow communications between:
 
-* Model layer -> View (MVVC) layer
-* API layer -> View (MVVC) layer
-* API layer -> Model layer
 * View (MVVC) layer -> API layer
-
+* Model layer -> View (MVVC) layer
+* API layer -> View (MVVC) layer / Model layer
