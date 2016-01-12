@@ -2,12 +2,12 @@
 
 ## High level architecture
 
-#### Three layers plus event bus:
+### Three layers plus event bus:
 
-Three layers (from top to bottom)
-1. View (MVVC) layer - where angular directive, controllers are defined.
-2. Model layer       - where business data objects are defined with methods to retrieve/update the data.
-3. API layer         - where API objects are defined, which handle http request.
+#### Three layers (from top to bottom)
+* View (MVVC) layer - where angular directive, controllers are defined.
+* Model layer       - where business data objects are defined with methods to retrieve/update the data.
+* API layer         - where API objects are defined, which handle http request.
 
 Between layers, each layer can only access the layer directly under it. This means
 
