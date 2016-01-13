@@ -2,7 +2,7 @@
 
 ## High level architecture
 
-### Three layers plus event bus
+### Three layers + event bus
 
 #### Three layers (from top to bottom):
 * View (MVVC) layer - where angular directive, controllers are defined.
