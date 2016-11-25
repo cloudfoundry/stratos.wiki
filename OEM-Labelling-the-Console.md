@@ -24,9 +24,9 @@ Creating a custom image involves the following two steps:
 1. Running the hsc-console-oem-builder docker image which compiles all brand assets into a format they can be used to update the hsc-console image. This step will also produce a `Dockerfile` which will patch the hsc-console image
 2. Building the updated hsc-console image using the generated Dockerfile.
 
-###  
+###   
 ```
-docker run -ti \
+docker run --rm \
 --volume [BRAND_FOLDER_PATH]:/brand \
 --volume [DIST_FOLDER_PATH]:/dist \
 [HSC_CONSOLE_OEM_BUILDER_IMAGE] \
