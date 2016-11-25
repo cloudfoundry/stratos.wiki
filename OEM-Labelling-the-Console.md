@@ -61,6 +61,7 @@ UPDATED_CONSOLE_IMAGE: Name of the new updated image (i.e `stackato/hsc-console:
 
 ### 3. Patch SDL in your Catalog
 
+
 ```
     {
       "name": "hsc-console",
