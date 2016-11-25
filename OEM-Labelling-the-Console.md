@@ -1,15 +1,26 @@
+### Applying an OEM Brand to the Console
+
+TODO 
+
 ### Creating a Brand folder
 
-TODO
+Create a folder, with the following structure:
+1. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
+2. `favicon.ico`: The brands' favicon.
+3. `images`: Any images that need to be replaced in the console.
+4. `product_strings.json`: This JSON file will contain overrides for the product names.
 
-### Creating a Console with OEM branding applied
+See stratos-ui/oem/examples for samples.
 
+### Creating a custom Console image with OEM branding applied
 
+Creating a custom image involves the following two steps:
+1. Compiling all brand assets into a format where they can b
 1. 
 ```
 docker run -ti \
---volume [path to brand folder]:/brand \
---volume [path to dist folder]:/dist \
+--volume [BRAND_FOLDER_PATH]:/brand \
+--volume [DIST_FOLDER_PATH]:/dist \
 stackato/hsc-console-oem-builder:[VERSION] \
 -c myDockerOrg/hsc-console:[VERSION]
 
