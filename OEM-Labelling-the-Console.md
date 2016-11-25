@@ -47,4 +47,6 @@ $ docker build \
 
 Update the property `tag`.
 
+4. Either upgrade version of delete instance and re-create console.
+
 
