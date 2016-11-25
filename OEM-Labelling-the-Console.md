@@ -15,4 +15,36 @@ stackato/hsc-console-oem-builder:[VERSION] \
 
 ```
 
+2. Dist folder will contain...
+```
+$ cd [path to dist folder]
+$ docker build \
+-f Dockerfile
+-t stackato/hsc-console:mybranded_version \ 
+.
+```
+
+3. Patch SDL
+
+```
+    {
+      "name": "hsc-console",
+      "version": "1.1.0-0-g4a7767e",
+      "vendor": "HPE",
+      "min_RAM_mb": 1024,
+      "min_disk_gb": 1,
+      "min_VCPU": 1,
+      "platform": "linux-x86_64",
+      "capabilities": [],
+      "repository": "docker.io",
+      "organization": "stackatotest",
+      "image": "hsc-console",
+      "tag": "mybranded_version",
+      "workload_type": "container",
+      "entrypoint": [],
+      "parameters": [
+```
+
+Update the property `tag`.
+
 
