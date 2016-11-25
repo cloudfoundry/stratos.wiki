@@ -11,7 +11,7 @@ Create a folder, with the following structure:
 
 See stratos-ui/oem/examples for samples.
 
-## Creating a custom Console image with OEM branding applied
+## Creating a customised Console with OEM branding applied
 
 Creating a custom image involves the following two steps:
 
