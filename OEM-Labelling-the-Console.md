@@ -7,7 +7,11 @@ TODO
 
 1. 
 ```
-docker run -ti --volume [PATH to brand folder]:/brand --volume [PATH to dist folder]:/dist stackato/hsc-console-oem-builder:latest -c stackato/hsc-console:oem -n stackatotest/hsc-console:suse
+docker run -ti \
+--volume [path to brand folder]:/brand \
+--volume [path to dist folder]:/dist \
+stackato/hsc-console-oem-builder:[VERSION] \
+-c stackato/hsc-console:[VERSION]
 
 ```
 
