@@ -27,7 +27,7 @@ Creating a custom image involves the following two steps:
 ### 1. Running `hsc-console-oem-builder`  
 ```
 docker run --rm \
---volume [BRAND_FOLDER_PATH]:/brand \
+--volume [_BRAND_FOLDER_PATH_]:/brand \
 --volume [DIST_FOLDER_PATH]:/dist \
 [HSC_CONSOLE_OEM_BUILDER_IMAGE] \
 -c [HSC_CONSOLE_IMAGE]
