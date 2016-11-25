@@ -16,7 +16,7 @@ See stratos-ui/oem/examples for samples.
 Creating a custom image involves the following two steps:
 
 1. Running a `hsc-console-oem-builder` executable container which compiles all brand assets into a format they can be used to update the `hsc-console` image. This step will also produce a `Dockerfile` which will patch the `hsc-console` image.
-2. Building the updated `hsc-console` image using the generated Dockerfile.
+2. Building the updated `hsc-console` image using the generated `Dockerfile`.
 3. Patching the SDL definition to deploy the console using the updated `hsc-console` image.
 
 ### 1. Running `hsc-console-oem-builder`  
