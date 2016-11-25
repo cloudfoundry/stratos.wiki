@@ -77,4 +77,4 @@ In your service catalog, update the HSC Console SDL (i.e services/HPE/hsc/4.0.1/
       "parameters": [
 ```
 
-Final step, deploy an instance of the Console using service manger.
+Final step, deploy an instance of the Console using HSM.
