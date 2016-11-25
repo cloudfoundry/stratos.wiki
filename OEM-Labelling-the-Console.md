@@ -4,11 +4,9 @@ Create a folder, with the following structure:
 
 1. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
 
-2. `favicon.ico`: The brands' favicon.
+2. `images`: Any images that need to be replaced in the console.
 
-3. `images`: Any images that need to be replaced in the console.
-
-4. `product_strings.json`: This JSON file will contain overrides for the product names.
+3. `product_strings.json`: This JSON file will contain overrides for the product names.
 
 
 See stratos-ui/oem/examples for samples.
