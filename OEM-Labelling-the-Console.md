@@ -11,7 +11,7 @@ docker run -ti \
 --volume [path to brand folder]:/brand \
 --volume [path to dist folder]:/dist \
 stackato/hsc-console-oem-builder:[VERSION] \
--c stackato/hsc-console:[VERSION]
+-c myDockerOrg/hsc-console:[VERSION]
 
 ```
 
@@ -37,7 +37,7 @@ $ docker build \
       "platform": "linux-x86_64",
       "capabilities": [],
       "repository": "docker.io",
-      "organization": "stackatotest",
+      "organization": "myDockerOrg",
       "image": "hsc-console",
       "tag": "mybranded_version",
       "workload_type": "container",
