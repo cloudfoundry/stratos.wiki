@@ -29,8 +29,8 @@ Creating a custom image involves the following two steps:
 docker run -ti \
 --volume [BRAND_FOLDER_PATH]:/brand \
 --volume [DIST_FOLDER_PATH]:/dist \
-stackato/hsc-console-oem-builder:[VERSION] \
--c myDockerOrg/hsc-console:[VERSION]
+[HSC_CONSOLE_OEM_BUILDER_IMAGE] \
+-c [HSC_CONSOLE_IMAGE]
 
 ```
 
