@@ -20,7 +20,7 @@ stackato/hsc-console-oem-builder:[VERSION] \
 $ cd [path to dist folder]
 $ docker build \
 -f Dockerfile
--t stackato/hsc-console:mybranded_version \ 
+-t myDockerOrg/hsc-console:mybranded_version \ 
 .
 ```
 
