@@ -1,8 +1,8 @@
-### Applying an OEM Brand to the Console
+## Applying an OEM Brand to the Console
 
 TODO 
 
-### Creating a Brand folder
+## Creating a Brand folder
 
 Create a folder, with the following structure:
 
@@ -17,11 +17,14 @@ Create a folder, with the following structure:
 
 See stratos-ui/oem/examples for samples.
 
-### Creating a custom Console image with OEM branding applied
+## Creating a custom Console image with OEM branding applied
 
 Creating a custom image involves the following two steps:
-1. Compiling all brand assets into a format where they can b
-1. 
+
+1. Running the hsc-console-oem-builder docker image which compiles all brand assets into a format they can be used to update the hsc-console image. This step will also produce a `Dockerfile` which will patch the hsc-console image
+2. Building the updated hsc-console image using the generated Dockerfile.
+
+###  
 ```
 docker run -ti \
 --volume [BRAND_FOLDER_PATH]:/brand \
