@@ -56,9 +56,7 @@ $ docker build \
 
 ### 3. Patch SDL in your Catalog
 
-In your service catalog, update the HSC Console SDL (i.e services/HPE/hsc/4.0.1/1.0.25-0-gb581066/sdl/sdl.json) and update the `tag` property in the `hsc-console` section has shown. 
-
-An instance with the patched image will contain the OEM branding
+In your service catalog, update the HSC Console SDL (i.e services/HPE/hsc/4.0.1/1.0.25-0-gb581066/sdl/sdl.json) and update the `tag` property in the `hsc-console` section as shown. 
 
 ```
     {
@@ -79,4 +77,4 @@ An instance with the patched image will contain the OEM branding
       "parameters": [
 ```
 
-
+Final step, deploy an instance of the Console using service manger.
