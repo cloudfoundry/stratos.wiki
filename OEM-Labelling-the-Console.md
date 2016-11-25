@@ -5,6 +5,7 @@ TODO
 ### Creating a Brand folder
 
 Create a folder, with the following structure:
+
 1. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
 
 2. `favicon.ico`: The brands' favicon.
