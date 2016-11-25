@@ -1,7 +1,3 @@
-## Applying an OEM Brand to the Console
-
-TODO 
-
 ## Creating a Brand folder
 
 Create a folder, with the following structure:
