@@ -10,7 +10,7 @@ Create a folder, with the following structure:
 
 4. 'favicon.ico' : Favorite Icon image to use for the console.
 
-See further detail below on creating a brand folder - [Brand Customization](#brand-customization).
+See further detail below on creating a brand folder - [OEM Customization](#brand-customization).
 
 ## Creating a customised Console with OEM branding applied
 
@@ -80,7 +80,7 @@ In your service catalog, update the HSC Console SDL (i.e services/HPE/hsc/4.0.1/
 
 Final step, deploy an instance of the Console using HSM.
 
-# Brand Customization
+# OEM Customization
 
 ## OEM Configuration
 
