@@ -145,7 +145,6 @@ Additionally, the following SASS variables can be set:
 | $login-page-text-panel-display | Use 'none' to hide the welcome text panel on the login view |
 | $link-color | Foreground color to use for text links |
 | $input-select-fg | Foreground color to use for input controls (e.g. radio button color) |
-|
 
 Example brand.scss file:
 
