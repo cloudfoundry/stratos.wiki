@@ -1,5 +1,3 @@
-# Build a custom OEM Version of the Console UI Image
-
 ## Creating a Brand folder
 
 Create a folder, with the following structure:
