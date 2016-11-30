@@ -1,12 +1,22 @@
+## Introduction
+
+The Console supports white-labeling or OEM customization of the UI.
+
+This is done by:
+
+1. Creating a Brand folder with the necessary customizations
+2. Building the Brand folder into a Brand pack that can be applied to a Console UI Docker Image to customize it. This process is done using a Docker image that contains the necessary tools.
+3. Building a new Console UI Image from the default Console UI images and applying the Brand pack generated in step 2.
+
 ## Creating a Brand folder
 
-Create a folder, with the following structure:
+Create a folder, with the following files/folders:
 
 1. `oem_config.json`: This JSON file contains overrides for product strings and configuration.
 
 2. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
 
-3. `images`: Any images that need to be replaced in the console.
+3. `images`: A folder containing images that need to be replaced in the console.
 
 4. 'favicon.ico' : Favorite Icon image to use for the console.
 
