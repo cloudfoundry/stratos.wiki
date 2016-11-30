@@ -88,7 +88,12 @@ The Console defines a small set of strings that can be easily changed to apply a
 
 The supported product strings are:
 
+Neil | Table
+---- | -----
+Test | test
+
 | Name | Purpose |
+
 | PRODUCT_VERSION | The product version to display - defaults to the appropriate version - e.g. 4.0 |
 | PRODUCT_NAME | The product name - e..g. "Helion Stackato" |
 | COMPANY_NAME | The company name to display in copyright messages |
