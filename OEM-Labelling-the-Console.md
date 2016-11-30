@@ -107,3 +107,19 @@ COMPANY_LOGO_HREF | Html link for company logo - defaults to 'images/brand_compa
 PRODUCT_FAMILY_LOGO_HREF | Html link for product family logo - defaults to 'images/brand_product_family_logo.png'
 ABOUT_COMPANY_LOGO_HREF | Html link for company logo on thew about page - defaults to 'images/brand_company_logo.png' 
 ABOUT_PRODUCT_FAMILY_LOGO_HREF| Html link for product family  logo on thew about page - defaults to 'images/brand_company_logo_rev.png'
+
+## Images
+
+You can change the favicon to use for the Console by placing a file named "favicon.ico" in the brand folder.
+
+All other images go inside an "images" folder - these will be copied into the images folder of the Console.
+
+The minimum set of images you should provide are:
+
+| Image | Purpose |
+| ----- | ------- |
+| login_bg.jpg | The background image to use for the login page |
+| brand_company_logo.png | Company logo |
+| brand_product_family_logo.png.png | Product family logo |
+| brand_product_family_logo_rev.png | Product familty logo to use on about page (dark background) |
+
