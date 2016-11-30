@@ -2,7 +2,7 @@
 
 Create a folder, with the following structure:
 
-1. `product_strings.json`: This JSON file will contain overrides for the product names.
+1. `oem_config.json`: This JSON file contains overrides for product strings and configuration.
 
 2. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
 
@@ -82,11 +82,11 @@ Final step, deploy an instance of the Console using HSM.
 
 # Brand Customization
 
-## Product Strings
+## OEM Configuration
 
-The Console defines a small set of strings that can be easily changed to apply a Brand to the Console. The strings are defined in a JSON file named product_strings.json. This is a simple JSON object with a flat set of name/values.
+The Console defines a small set of configuration values that can be easily changed to apply a brand to the Console. This configuration is defined in a JSON file named oem_config.json. This is a simple JSON object with a flat set of name/values.
 
-The supported product strings are:
+The supported config settings are:
 
 Name | Purpose
 ---- | -------
@@ -123,7 +123,7 @@ The minimum set of images you should provide are:
 | brand_product_family_logo.png.png | Product family logo |
 | brand_product_family_logo_rev.png | Product familty logo to use on about page (dark background) |
 
-Note that you can change the logo URLs using the product strings - the file names above relate to the default URLs that are set.
+Note that you can change the logo URLs using the OEM configuration - the file names above relate to the default URLs that are set.
 
 ## Styling
 
