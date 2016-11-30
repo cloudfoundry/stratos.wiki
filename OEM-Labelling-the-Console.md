@@ -129,7 +129,7 @@ Note that you can change the logo URLs using the OEM configuration - the file na
 
 The Console uses SASS stylesheets to generate the CSS for the UI. Customization of the styling can be achieved by overriding a number of SASS variables in a file named "brand.scss" within the brand folder.
 
-The following SASS variables can be overridden:
+The following SASS variables should be overridden by a brand:
 
 | Variable | Purpose |
 | -------- | ------- |
@@ -137,7 +137,15 @@ The following SASS variables can be overridden:
 | $page-header-fg| Foreground color for the page header bar |
 | $page-header-bg| Background color for the page header bar |
 | $page-header-active-fg| Foreground color to use in the page header for active items (e.g. hover) |
+
+Additionally, the following SASS variables can be set:
+
+| Variable | Purpose |
+| -------- | ------- |
 | $login-page-text-panel-display | Use 'none' to hide the welcome text panel on the login view |
+| $link-color | Foreground color to use for text links |
+| $input-select-fg | Foreground color to use for input controls (e.g. radio button color) |
+|
 
 Example brand.scss file:
 
@@ -153,4 +161,3 @@ $page-header-active-fg: #000 !default;
 // Hide welcome text panel on the login page
 $login-page-text-panel-display: none;
 ```
-
