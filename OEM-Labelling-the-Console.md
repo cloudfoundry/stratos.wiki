@@ -139,7 +139,7 @@ The following SASS variables can be overridden:
 
 Example brand.scss file:
 
-''''
+```
 $my-primary: red;
 $brand-primary: $my-primary;
 
@@ -150,5 +150,5 @@ $page-header-active-fg: #000 !default;
 
 // Hide welcome text panel on the login page
 $login-page-text-panel-display: none;
-''''
+```
 
