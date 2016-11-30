@@ -10,7 +10,7 @@ Create a folder, with the following structure:
 
 4. 'favicon.ico' : Favorite Icon image to use for the console.
 
-See further detail below on creating a brand folder - .
+See further detail below on creating a brand folder - [#brand-customization].
 
 ## Creating a customised Console with OEM branding applied
 
