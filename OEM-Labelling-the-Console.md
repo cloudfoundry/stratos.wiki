@@ -123,6 +123,8 @@ The minimum set of images you should provide are:
 | brand_product_family_logo.png.png | Product family logo |
 | brand_product_family_logo_rev.png | Product familty logo to use on about page (dark background) |
 
+Note that you can change the logo URLs using the product strings - the file names above relate to the default URLs that are set.
+
 ## Styling
 
 The Console uses SASS stylesheets to generate the CSS for the UI. Customization of the styling can be achieved by overriding a number of SASS variables in a file named "brand.scss" within the brand folder.
