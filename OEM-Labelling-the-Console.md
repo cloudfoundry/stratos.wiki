@@ -123,3 +123,32 @@ The minimum set of images you should provide are:
 | brand_product_family_logo.png.png | Product family logo |
 | brand_product_family_logo_rev.png | Product familty logo to use on about page (dark background) |
 
+## Styling
+
+The Console uses SASS stylesheets to generate the CSS for the UI. Customization of the styling can be achieved by overriding a number of SASS variables in a file named "brand.scss" within the brand folder.
+
+The following SASS variables can be overridden:
+
+| Variable | Purpose |
+| -------- | ------- |
+| $brand-primary | The brand's primary color |
+| $page-header-fg| Foreground color for the page header bar |
+| $page-header-bg| Background color for the page header bar |
+| $page-header-active-fg| Foreground color to use in the page header for active items (e.g. hover) |
+| $login-page-text-panel-display | Use 'none' to hide the welcome text panel on the login view |
+
+Example brand.scss file:
+
+''''
+$my-primary: red;
+$brand-primary: $my-primary;
+
+// Colors for the header bar
+$page-header-fg: #fff !default;
+$page-header-bg: $my-primary !default;
+$page-header-active-fg: #000 !default;
+
+// Hide welcome text panel on the login page
+$login-page-text-panel-display: none;
+''''
+
