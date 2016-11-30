@@ -2,14 +2,15 @@
 
 Create a folder, with the following structure:
 
-1. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
+1. `product_strings.json`: This JSON file will contain overrides for the product names.
 
-2. `images`: Any images that need to be replaced in the console.
+2. `brand.scss`: This SASS stylesheet should contain all the overrides required for the brand styling
 
-3. `product_strings.json`: This JSON file will contain overrides for the product names.
+3. `images`: Any images that need to be replaced in the console.
 
+4. 'favicon.ico' : Favorite Icon image to use for the console.
 
-See stratos-ui/oem/examples for samples.
+See further detail below on creating a brand folder.
 
 ## Creating a customised Console with OEM branding applied
 
@@ -78,3 +79,30 @@ In your service catalog, update the HSC Console SDL (i.e services/HPE/hsc/4.0.1/
 ```
 
 Final step, deploy an instance of the Console using HSM.
+
+# Brand Customization
+
+## Product Strings
+
+The Console defines a small set of strings that can be easily changed to apply a Brand to the Console. The strings are defined in a JSON file named product_strings.json. This is a simple JSON object with a flat set of name/values.
+
+The supported product strings are:
+
+| Name | Purpose |
+| PRODUCT_VERSION | The product version to display - defaults to the appropriate version - e.g. 4.0 |
+| PRODUCT_NAME | The product name - e..g. "Helion Stackato" |
+| COMPANY_NAME | The company name to display in copyright messages |
+| PRODUCT_CONSOLE | The full product name for the console - e.g. "Helion Stackato Console" |
+| CONSOLE | The short name for the console - defaults to "Console" |
+| CODE_ENGINE | Label to use for Code Engine product - e.g. "Helion Code Engine" |
+| CLOUD_FOUNDRY| Label to use for Cloud Foundry product - e.g. "Helion Cloud Foundry" |
+| TERMS_OF_USE | Label to use for Terms of Use - e.g. "Terms of Use" |
+| PRIVACY | Label to use Privacy - e.g. "Privacy" |
+| TERMS_OF_USE_HREF | Html link for the terms of use page |
+| TERMS_OF_USE_HREF | Html link for the terms of use page |
+| COMPANY_HREF | Html link for the company home page |
+| PRIVACY_HREF | Html link for the privacy page |
+| COMPANY_LOGO_HREF | Html link for company logo - defaults to 'images/brand_company_logo.png' |
+| PRODUCT_FAMILY_LOGO_HREF | Html link for product family logo - defaults to 'images/brand_product_family_logo.png' |
+| ABOUT_COMPANY_LOGO_HREF | Html link for company logo on thew about page - defaults to 'images/brand_company_logo.png' |
+| ABOUT_PRODUCT_FAMILY_LOGO_HREF| Html link for product family  logo on thew about page - defaults to 'images/brand_company_logo_rev.png' |
