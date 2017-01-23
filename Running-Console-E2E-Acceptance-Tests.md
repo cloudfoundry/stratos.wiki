@@ -2,7 +2,7 @@ The Console E2E tests use Selenium/WebDriver via Protractor. These tests run aga
 
 These tests can be run against a development environment and also a deployed Console environment.
 
-Note that these test are destructive - they will remove endpoints from the Console and register new ones, in order to test the various user and registration workflows.
+> Note that these tests are destructive - they will remove endpoints from the Console and register new ones, in order to test the various user and registration workflows.
 
 You will need the `stratos-ui` git repository cloned on the machine where you want to run the tests. You will need `nodejs` to be installed on this machine as well.
 
