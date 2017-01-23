@@ -1,4 +1,4 @@
-The Console E2E tests use Selenium/WebDriver via Protractor. These tests run against the Console UI loasded into the Chrome browser and drive the browser as if a user was interacting with the application.
+The Console E2E tests use Selenium/WebDriver via Protractor. These tests run against the Console UI by loading it into a Chrome browser and driving the browser as if a user was interacting with the application.
 
 These tests can be run against a development environment and also a deployed Console environment.
 
