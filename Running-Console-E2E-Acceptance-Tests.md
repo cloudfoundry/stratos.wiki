@@ -34,4 +34,10 @@ To run the tests, from the tools folder, run:
 
 This will run the tests and you will see an instance of chrome open and run.
 
-These tests can be integrated into a Concourse pipeline.
+These tests can be integrated into a Concourse pipeline. If you are doing this, then you should use the "headless-e2e" target to run the tests, i.e.
+
+    npm run headless-e2e
+
+Details for the Console CI Concourse pipeline can be found here:
+
+https://github.com/hpcloud/stratos-deploy/tree/master/ci
