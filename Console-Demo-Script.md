@@ -21,9 +21,9 @@ Start on the App-Wall screen while doing the intro.
 ## Dive-in
 
 1. Endpoints dashboard
-* Administrators register endpoints for developers to use (demo adding the hscdemo CF https://hcf.hscdemo.stacktest.io)
-* Developers connect to these endpoints using their own credentials (connect to newly added CF)
-* In addition to CF and HCE endpoints, VCSes registered in Code Engine will also appear on the dashboard. This allows developers to connect the Console to VCS servers using their Personal Access Token. (Show the manage tokens screen)
+  * Administrators register endpoints for developers to use (demo adding the hscdemo CF https://hcf.hscdemo.stacktest.io)
+  * Developers connect to these endpoints using their own credentials (connect to newly added CF)
+  * In addition to CF and HCE endpoints, VCSes registered in Code Engine will also appear on the dashboard. This allows developers to connect the Console to VCS servers using their Personal Access Token. (Show the manage tokens screen)
 
 1. Applications
 * Grid + list view
