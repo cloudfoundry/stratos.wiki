@@ -7,17 +7,19 @@ Starting state of the system:
 * Registered and connected our primary CF https://hcf.hsc.stacktest.io
 * Registered and connected our primary HCE endpoint https://hce.hscdemo.stacktest.io
 * Register a GitHub PAT
+
 Start on the App-Wall screen while doing the intro.
 
-I. Intro
+## Intro
 The Stackato Console allows Administrators and Developers to visually interact with other Stackato Services. In particular, Cloud Foundry endpoints and applications.
 (Basic architecture) The front-end is written in Angularjs and interacts with services via a Go backend. Endpoints info and user tokens are stored in a small Postgres DB.
 Like other Stackato services the Console runs as pods in Kubernetes and is deployed, managed and upgraded via HSM.
 
 (General design) Discreet collapsible side navigation to maximise use of space. (If on small laptop screen, collapse navbar for the rest of demo)
 
-II. Dive-in
-1. Endpoints dashboard
+## Dive-in
+
+1.  Endpoints dashboard
 - Administrators register endpoints for developers to use (demo adding the hscdemo CF https://hcf.hscdemo.stacktest.io)
 - Developers connect to these endpoints using their own credentials (connect to newly added CF)
 - In addition to CF and HCE endpoints, VCSes registered in Code Engine will also appear on the dashboard. This allows developers to connect the Console to VCS servers using their Personal Access Token. (Show the manage tokens screen)
@@ -41,7 +43,7 @@ II. Dive-in
 - CRUD operations on Org and Space
 - Admins can manage user roles
 
-III. What’s next (NOT in 4.1) (demo these if time allows)
+## What’s next (NOT in 4.1) (demo these if time allows)
 - HSM integration (view catalogue, trigger updates etc.)
 - Kubernetes metrics
 - Cloud Foundry Firehose
