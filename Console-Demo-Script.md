@@ -21,31 +21,31 @@ Start on the App-Wall screen while doing the intro.
 ## Dive-in
 
 1. Endpoints dashboard
-  * Administrators register endpoints for developers to use (demo adding the hscdemo CF https://hcf.hscdemo.stacktest.io)
-  * Developers connect to these endpoints using their own credentials (connect to newly added CF)
-  * In addition to CF and HCE endpoints, VCSes registered in Code Engine will also appear on the dashboard. This allows developers to connect the Console to VCS servers using their Personal Access Token. (Show the manage tokens screen)
+ * Administrators register endpoints for developers to use (demo adding the hscdemo CF https://hcf.hscdemo.stacktest.io)
+ * Developers connect to these endpoints using their own credentials (connect to newly added CF)
+ * In addition to CF and HCE endpoints, VCSes registered in Code Engine will also appear on the dashboard. This allows developers to connect the Console to VCS servers using their Personal Access Token. (Show the manage tokens screen)
 
 1. Applications
-* Grid + list view
-* Sorting
-* Search by name
-* Filter by Endpoint/Org/Space
-* Overall it should be quick and easy to locate your apps even if you have lots
+ * Grid + list view
+ * Sorting
+ * Search by name
+ * Filter by Endpoint/Org/Space
+ * Overall it should be quick and easy to locate your apps even if you have lots
 
 1. Drill into an app
-* Summary shows interesting metadata from CF (memory usage out of allocated etc.)
-* Log Stream
-* Operations: stop, restart (while on the log stream tab, perform a stop then start and show that the stream not only shows stdout from the app but also logging from diego-cell)
-* Add routes + bind services
-* CLI: in case you miss the CLIs, we show you a few context-aware CLI commands
-* Skip pipeline as Phani should cover that
+ * Summary shows interesting metadata from CF (memory usage out of allocated etc.)
+ * Log Stream
+ * Operations: stop, restart (while on the log stream tab, perform a stop then start and show that the stream not only  shows stdout from the app but also logging from diego-cell)
+ * Add routes + bind services
+ * CLI: in case you miss the CLIs, we show you a few context-aware CLI commands
+ * Skip pipeline as Phani should cover that
 
 1. Rich UI to manage CF
-* CRUD operations on Org and Space
-* Admins can manage user roles
+ * CRUD operations on Org and Space
+ * Admins can manage user roles
 
 ## What’s next (NOT in 4.1) (demo these if time allows)
-* HSM integration (view catalogue, trigger updates etc.)
-* Kubernetes metrics
-* Cloud Foundry Firehose
+ * HSM integration (view catalogue, trigger updates etc.)
+ * Kubernetes metrics
+ * Cloud Foundry Firehose
 
