@@ -59,10 +59,122 @@ There's no mandated IDE, but if you choose VS Code here's some helpful plug-ins
 * Angular v4 TypeScript Snippets
 * Git Lens
 * gitignore
+* Document This
+* Git History
 ### Of Interest
 * Eclipse Keymap
 * Code Spell Checker
    * List of words to exclude coming soon
+* EditorConfig for VS Code (for legacy, not sure if this is still needed)
+* Move TS - Move files and automatically update imports
+
+Example settings
+```
+{
+    "gitlens.blame.line.enabled": false,
+    "gitlens.codeLens.recentChange.enabled": false,
+    "gitlens.codeLens.authors.enabled": false,
+    "gitlens.blame.highlight.locations": [
+        "gutter",
+        "overview"
+    ],
+    "gitlens.currentLine.enabled": false,
+    "gitlens.hovers.currentLine.enabled": false,
+    "editor.fontSize": 12,
+    "editor.formatOnSave": true,
+    "editor.rulers": [
+        140
+    ],
+    "editor.renderLineHighlight": "none",
+    "search.exclude": {
+        "node_modules": true,
+        "**/node_modules": true,
+        "**/bower_components": true,
+        "coverage": true,
+        "components/*/backend/vendor": true,
+        "*.orig": true
+    },
+    "search.useIgnoreFilesByDefault": true,
+    "tslint.validateWithDefaultConfig": true,
+    "tslint.configFile": "tslint.json",
+    "tslint.autoFixOnSave": true,
+    "tslint.alwaysShowStatus": true,
+    "tslint.alwaysShowRuleFailuresAsWarnings": true,
+    "explorer.autoReveal": false,
+    "extensions.ignoreRecommendations": false,
+    "TodoParser": {
+        "folderExclude": [
+            "node_modules",
+            ".vscode"
+        ]
+    },
+    "cSpell.userWords": [
+        "Guids",
+        "action",
+        "api",
+        "cnsi",
+        "cnsis",
+        "confirmation",
+        "dialog",
+        "falsies",
+        "guid",
+        "iapi",
+        "initialise",
+        "initialised",
+        "injectable",
+        "memberof",
+        "ngrx",
+        "normalizr",
+        "strat",
+        "unsubscribe",
+        "vars"
+    ],
+    "cSpell.language": ",en-GB",
+    "cSpell.enabledLanguageIds": [
+        "c",
+        "css",
+        "cpp",
+        "csharp",
+        "fonts",
+        "go",
+        "handlebars",
+        "javascript",
+        "javascriptreact",
+        "json",
+        "latex",
+        "markdown",
+        "php",
+        "plaintext",
+        "python",
+        "restructuredtext",
+        "text",
+        "typescript",
+        "typescriptreact",
+        "yml",
+        "html"
+    ],
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/CVS": true,
+        "**/.DS_Store": true,
+        "**/tmp": true,
+        "**/node_modules": true,
+        "**/bower_components": true,
+        "**/dist": true,
+        "**/.orig": true
+    },
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/node_modules/**": true,
+        "**/tmp/**": true,
+        "**/bower_components/**": true,
+        "**/dist/**": true
+    },
+}
+```
 
 ## ExpressionChangedAfterItHasBeenCheckedError Pain
 ### Links
